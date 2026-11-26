@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 250 600 1110" width="600" height="1110" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300">
+<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#111"/></marker></defs>
+<rect x="0" y="250" width="600" height="1110" fill="#ffffff"/>
+<g transform="translate(0,1610) scale(1,-1)">
+<rect x="119" y="553" width="310" height="452" rx="28" fill="#f3f3f3" stroke="#111111" stroke-width="4"/>
+<path d="M250,1258 V1210" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="143" y="1120" width="214" height="87" rx="8" fill="#f4d9d9" stroke="#111111" stroke-width="4"/>
+<path d="M250,1118 V1085" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="250" cy="1068" r="17" fill="#fff" stroke="#111111" stroke-width="3.5"/>
+<path d="M233,1068 H267 M250,1051 V1085" stroke="#111111" stroke-width="3.5" fill="none"/>
+<path d="M267,1068 H299" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="332" cy="1068" r="33" fill="#fff" stroke="#111111" stroke-width="3.5"/>
+<path d="M310,1068 C318,1044 328,1044 332,1068 S346,1092 354,1068" stroke="#111111" stroke-width="3.5" fill="none"/>
+<path d="M250,1051 V927" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M250,955 H185 Q173,955 173,943 V925" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M250,955 H315 Q327,955 327,943 V925" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="143" y="808" width="214" height="117" rx="8" fill="#fbe0c3" stroke="#111111" stroke-width="4"/>
+<rect x="143" y="758" width="214" height="40" rx="8" fill="#f3f3c6" stroke="#111111" stroke-width="4"/>
+<path d="M250,985 H384 Q406,985 406,963 V800 Q406,778 384,778 H359" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M250,758 V713" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="143" y="628" width="214" height="85" rx="8" fill="#cfe6f6" stroke="#111111" stroke-width="4"/>
+<rect x="143" y="578" width="214" height="40" rx="8" fill="#f3f3c6" stroke="#111111" stroke-width="4"/>
+<path d="M250,743 H384 Q406,743 406,721 V620 Q406,598 384,598 H359" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M250,578 V523" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="143" y="483" width="214" height="40" rx="8" fill="#dddcf0" stroke="#111111" stroke-width="4"/>
+<path d="M250,481 V441" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="143" y="401" width="214" height="40" rx="8" fill="#d6e8d6" stroke="#111111" stroke-width="4"/>
+<path d="M250,399 V363" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+</g>
+<text x="250" y="306.6" font-size="36" text-anchor="middle" fill="#222">Inputs</text>
+<text x="250.0" y="438.1" font-size="29" text-anchor="middle" fill="#222">Input</text>
+<text x="250.0" y="475.1" font-size="29" text-anchor="middle" fill="#222">Embedding</text>
+<text x="460" y="532.2" font-size="35" text-anchor="middle" fill="#222">Positional</text>
+<text x="460" y="576.2" font-size="35" text-anchor="middle" fill="#222">Encoding</text>
+<text x="250.0" y="716.6" font-size="29" text-anchor="middle" fill="#222">Masked</text>
+<text x="250.0" y="753.6" font-size="29" text-anchor="middle" fill="#222">Multi-Head</text>
+<text x="250.0" y="790.6" font-size="29" text-anchor="middle" fill="#222">Attention</text>
+<text x="250.0" y="842.1" font-size="29" text-anchor="middle" fill="#222">Add &amp; Norm</text>
+<text x="250.0" y="931.1" font-size="29" text-anchor="middle" fill="#222">Feed</text>
+<text x="250.0" y="968.1" font-size="29" text-anchor="middle" fill="#222">Forward</text>
+<text x="250.0" y="1022.1" font-size="29" text-anchor="middle" fill="#222">Add &amp; Norm</text>
+<text x="479" y="826.9" font-size="34" text-anchor="middle" fill="#222">N×</text>
+<text x="250.0" y="1117.2" font-size="29" text-anchor="middle" fill="#222">Linear</text>
+<text x="250.0" y="1199.2" font-size="29" text-anchor="middle" fill="#222">Softmax</text>
+<text x="250" y="1281.6" font-size="36" text-anchor="middle" fill="#222">Output</text>
+<text x="250" y="1325.6" font-size="36" text-anchor="middle" fill="#222">Probabilities</text>
+</svg>

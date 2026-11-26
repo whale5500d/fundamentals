@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 253 700 1117" width="700" height="1117" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="300">
+<defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="14" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14 z" fill="#111"/></marker></defs>
+<rect x="0" y="253" width="700" height="1117" fill="#ffffff"/>
+<g transform="translate(0,1623) scale(1,-1)">
+<rect x="165" y="547" width="315" height="458" rx="28" fill="#f3f3f3" stroke="#111111" stroke-width="4"/>
+<path d="M150,1258 V1210" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="65" y="1120" width="170" height="87" rx="8" fill="#f4d9d9" stroke="#111111" stroke-width="4"/>
+<path d="M350,1258 V1210" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="265" y="1120" width="170" height="87" rx="8" fill="#bfece8" stroke="#0b7a75" stroke-width="4"/>
+<path d="M550,1258 V1210" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="465" y="1120" width="170" height="87" rx="8" fill="#f4d9d9" stroke="#d62828" stroke-width="5.5"/>
+<path d="M350,1118 V1067" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M150,1118 V1072 Q150,1050 172,1050 H332" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M550,1118 V1072 Q550,1050 528,1050 H368" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<circle cx="350" cy="1050" r="17" fill="#fff" stroke="#111111" stroke-width="3.5"/>
+<path d="M333,1050 H367 M350,1033 V1067" stroke="#111111" stroke-width="3.5" fill="none"/>
+<path d="M350,1033 V927" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M350,955 H285 Q273,955 273,943 V925" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M350,955 H415 Q427,955 427,943 V925" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="243" y="838" width="214" height="87" rx="8" fill="#fbe0c3" stroke="#111111" stroke-width="4"/>
+<rect x="243" y="788" width="214" height="40" rx="8" fill="#f3f3c6" stroke="#111111" stroke-width="4"/>
+<path d="M350,985 H212 Q190,985 190,963 V830 Q190,808 212,808 H241" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M350,788 V710" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="243" y="622" width="214" height="88" rx="8" fill="#cfe6f6" stroke="#111111" stroke-width="4"/>
+<rect x="243" y="572" width="214" height="40" rx="8" fill="#f3f3c6" stroke="#111111" stroke-width="4"/>
+<path d="M350,748 H212 Q190,748 190,726 V614 Q190,592 212,592 H241" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M350,572 V513" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M350,513 H222 Q200,513 200,491 V477" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M350,513 H478 Q500,513 500,491 V477" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="85" y="397" width="230" height="80" rx="8" fill="#bfece8" stroke="#0b7a75" stroke-width="4"/>
+<rect x="385" y="397" width="230" height="80" rx="8" fill="#bfece8" stroke="#0b7a75" stroke-width="4"/>
+<path d="M200,395 V357" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M500,395 V357" fill="none" stroke="#111111" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+</g>
+<text x="150" y="298.2" font-size="32" text-anchor="middle" fill="#222">Inputs</text>
+<text x="150" y="338.2" font-size="32" text-anchor="middle" fill="#222">[CLS] … [SEP]</text>
+<text x="150.0" y="451.1" font-size="29" text-anchor="middle" fill="#222">Token</text>
+<text x="150.0" y="488.1" font-size="29" text-anchor="middle" fill="#222">Embedding</text>
+<text x="350" y="298.2" font-size="32" text-anchor="middle" fill="#222">Segment</text>
+<text x="350" y="338.2" font-size="32" text-anchor="middle" fill="#222">A / B</text>
+<text x="350.0" y="451.1" font-size="29" text-anchor="middle" fill="#222">Segment</text>
+<text x="350.0" y="488.1" font-size="29" text-anchor="middle" fill="#222">Embedding</text>
+<text x="550" y="298.2" font-size="32" text-anchor="middle" fill="#222">Position</text>
+<text x="550" y="338.2" font-size="32" text-anchor="middle" fill="#222">0 … 511</text>
+<text x="550.0" y="451.1" font-size="29" text-anchor="middle" fill="#222">Position</text>
+<text x="550.0" y="488.1" font-size="29" text-anchor="middle" fill="#222">Embedding</text>
+<text x="350.0" y="733.1" font-size="29" text-anchor="middle" fill="#222">Multi-Head</text>
+<text x="350.0" y="770.1" font-size="29" text-anchor="middle" fill="#222">Attention</text>
+<text x="350.0" y="825.1" font-size="29" text-anchor="middle" fill="#222">Add &amp; Norm</text>
+<text x="350.0" y="948.6" font-size="29" text-anchor="middle" fill="#222">Feed</text>
+<text x="350.0" y="985.6" font-size="29" text-anchor="middle" fill="#222">Forward</text>
+<text x="350.0" y="1041.2" font-size="29" text-anchor="middle" fill="#222">Add &amp; Norm</text>
+<text x="113" y="842.9" font-size="34" text-anchor="middle" fill="#222">N×</text>
+<text x="113" y="874.7" font-size="22" text-anchor="middle" fill="#d62828">12 (base)</text>
+<text x="113" y="902.7" font-size="22" text-anchor="middle" fill="#d62828">24 (large)</text>
+<text x="200.0" y="1177.7" font-size="29" text-anchor="middle" fill="#222">Masked LM</text>
+<text x="200.0" y="1214.7" font-size="29" text-anchor="middle" fill="#222">Head</text>
+<text x="500.0" y="1176.6" font-size="26" text-anchor="middle" fill="#222">Next Sentence</text>
+<text x="500.0" y="1213.6" font-size="26" text-anchor="middle" fill="#222">Prediction Head</text>
+<text x="186" y="1131.7" font-size="22" text-anchor="end" fill="#222">All tokens</text>
+<text x="514" y="1131.7" font-size="22" text-anchor="start" fill="#222">[CLS]</text>
+<text x="200" y="1297.5" font-size="30" text-anchor="middle" fill="#222">Masked Token</text>
+<text x="200" y="1335.5" font-size="30" text-anchor="middle" fill="#222">Predictions</text>
+<text x="500" y="1297.5" font-size="30" text-anchor="middle" fill="#222">IsNext /</text>
+<text x="500" y="1335.5" font-size="30" text-anchor="middle" fill="#222">NotNext</text>
+<rect x="505" y="798" width="40" height="26" rx="6" fill="#bfece8" stroke="#0b7a75" stroke-width="4"/>
+<text x="559" y="819" font-size="26" fill="#222">Added</text>
+<rect x="505" y="840" width="40" height="26" rx="6" fill="#f3f3f3" stroke="#d62828" stroke-width="5.5"/>
+<text x="559" y="861" font-size="26" fill="#222">Changed</text>
+</svg>
