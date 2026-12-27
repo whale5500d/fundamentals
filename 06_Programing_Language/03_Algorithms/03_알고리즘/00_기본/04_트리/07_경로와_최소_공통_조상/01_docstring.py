@@ -1,7 +1,4 @@
 # 경로와 최소 공통 조상(LCA, Lowest Common Ancestor)
-# 경로는 간선(edge)으로 이어진 노드의 나열이다. 같은 노드를 두 번 지나지 않는다.
-# 공통 조상은 두 노드의 조상이면서 동시에 다른 노드의 조상이기도 한 노드를 의미한다.
-# 최소 공통 조상은 공통 조상 중 깊이가 가장 깊은 노드를 의미한다. 두 노드에서 루트 쪽으로 올라갈 때 처음 만나는 노드다.
 
 # 문제
 # 1. has_path_sum: 루트에서 리프까지의 경로 중 값의 합이 target_sum인 경로가 있으면 True, 빈 트리는 False
@@ -107,9 +104,16 @@ def tree_to_list(root: TreeNode | None) -> list[int | None]:
     return result
 
 
+# 경로: 간선(edge)으로 이어진 노드의 나열이다. 같은 노드를 두 번 지나지 않는다.
+# 루트-리프 경로: 루트에서 시작해 리프에서 끝나는 경로다. 자식이 하나인 노드는 리프가 아니므로, 그 노드에서 끝나는 경로는 루트-리프 경로가 아니다. min_depth의 "자식의 하나인 노드" 규칙이 적용된다.
+# 경로 합(path sum): 경로에 포함된 노드 값의 합이다.
+
 import sys
 sys.setrecursionlimit(10_000)
 # 1. 경로 합 존재 여부
+# 루트에서 내려가며 남은 합에서 현재 값을 빼 가는 방식을 쓴다.
+# 리프에 도착했을 때 남은 값이 0이면 그 경로의 합이 target_sum과 같다.
+# 값이 음수일 수도 있으므로 남은 값이 값이 음수라고 중간에 가지치기(pruning)하면 안 된다.
 def has_path_sum(root: TreeNode | None, target_sum: int) -> bool:
     # --- 방법 1: 재귀 ---
     # # 기저 조건 1: 노드가 None이면 반환할 값 (빈 트리 포함)
@@ -158,6 +162,11 @@ def has_path_sum(root: TreeNode | None, target_sum: int) -> bool:
     return False
 
 # 2. 루트에서 모든 리프까지의 경로
+# 재귀에서는 경로를 담는 리스트 하나를 모든 호출이 공유한다.
+# 노드에 들어갈 때 append, 자식 탐색이 끝나 부모로 돌아갈 때 pop으로 되돌린다.
+# 이 방식을 되돌리기(backtracking)라 한다.
+# 리프에서 결과에 넣을 때는 공유 리스트의 복사본을 넣어야 한다.
+# 복사하지 않으면 이후 pop으로 결과 안의 리스트도 함께 바뀐다.
 def root_to_leaf_paths(root: TreeNode | None) -> list[list[int]]:
     # --- 방법 1: 재귀 ---
     # # 예외 처리: 루트가 None이면 반환할 값
@@ -216,6 +225,10 @@ def root_to_leaf_paths(root: TreeNode | None) -> list[list[int]]:
     return result
 
 # 3. 트리의 지름
+# 지름: 트리 안의 임의의 두 노드 사이 경로 중 가장 긴 경로의 간선 수다.
+# 가장 긴 경로는 어떤 노드를 꼭짓점(경로에서 가장 위에 있는 노드)으로 가지며, 루트를 지나지 않을 수도 있다.
+# 높이를 노드 수로 셀 때(None은 0, 리프는 1), 노드 하나를 꼭짓점으로 하는 가장 긴 경로의 간선 수는 왼쪽 높이 + 오른쪽 높이다.
+# 지름은 모든 노드에서 이 값의 최댓값이다.
 def tree_diameter(root: TreeNode | None) -> int:
     # --- 방법 1: 재귀 ---
     # # 지름을 기록할 변수 (보조 함수 안에서 바깥 변수를 갱신하므로 nonlocal 필요)
@@ -285,7 +298,16 @@ def tree_diameter(root: TreeNode | None) -> int:
     # 지름을 반환
     return longest_diameter
 
-# 4. 이진 탐색 트리의 최소 공통 조상
+# 조상(ancestor): 루트에서 어떤 노드까지 가능 경로 위의 노드다. 이 문제에서는 노드 자기 자신도 조상으로 본다.
+# 공통 조상(Common Ancestor): 두 노드의 조상이면서 동시에 다른 노드의 조상이기도 한 노드를 의미한다.
+# 최소 공통 조상(LCA, Lowest Common Ancestor): 두 노드의 공통 조상 중 가장 깊은 노드를 의미한다. 한 노드가 다른 노드의 조상이면 그 노드가 LCA다. 예를 들어 [3, 5, 1, 6, 2, 0, 8, None, None, 7, 4]에서 5와 4의 LCA는 5이다.
+
+# 4. 이진 탐색 트리의 LCA
+# BST는 왼쪽 서브트리의 값이 현재 값보다 작고 오른쪽 서브트리의 값이 현재 값보다 크다. 그래서 값 비교만으로 방향을 정할 수 있다.
+# (1) 두 값이 모두 현재 값보다 작으면 LCA는 왼쪽 서브트리에 있다.
+# (2) 두 값이 모두 현재 값보다 크면 LCA는 오른쪽 서브트리에 있다.
+# (3) 그 외(두 값이 갈라지거나, 한 값이 현재 값과 같음)이면 현재 노드가 LCA다.
+# 한쪽 방향으로만 내려가므로 재귀 없이 반복문 하나로 풀리고, 시간은 O(깊이)다.
 def lowest_common_ancestor_bst(root: TreeNode | None, first_value: int, second_value: int) -> int:
     # 제약상 root는 None이 아님 (타입 좁히기용)
     assert root is not None
@@ -320,7 +342,12 @@ def lowest_common_ancestor_bst(root: TreeNode | None, first_value: int, second_v
         else:
             return current_node.value
 
-# 5. 이진 트리의 최소 공통 조상
+# 5. 이진 트리의 LCA
+# 값의 크기로 방향을 정할 수 없으므로 트리 전체를 탐색해야 한다.
+# 재귀 방식은 각 노드가 "내 서브트리 안에서 찾은 노드"를 위로 반환한다.
+# (1) 현재 노드가 두 값 중 하나이면 현재 노드를 반환한다. 한 값이 다른 값의 조상인 경우도 여기서 처리된다.
+# (2) 왼쪽과 오른쪽 서브트리에서 모두 노드를 찾았으면, 두 값이 양쪽에 나뉘어 있으므로 현재 노드가 LCA다.
+# (3) 한쪽에서만 찾았으면 그 결과를 그대로 위로 전달한다.
 def lowest_common_ancestor(root: TreeNode | None, first_value: int, second_value: int) -> int:
     # 제약상 root는 None이 아님 (타입 좁히기용)
     assert root is not None
