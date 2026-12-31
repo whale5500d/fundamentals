@@ -243,7 +243,7 @@
     - GAN의 미니맥스 손실 함수
       - [미니맥스 손실 함수(minimax loss)](https://en.wikipedia.org/wiki/Minimax)는 생성기와 판별기의 손실 함수를 하나의 함수로 통합하는 것이다.
       - 해당 손실 함수를 판별기는 최대화하려 하고, 생성기는 최소화한다.
-      - $Minimax loss = V = \frac{1}{m}\sum_{i=1}^{m}\log D(\mathbf{x}^{(i)}) + \frac{1}{n}\sum_{j=1}^{n}\log\big(1-D(G(\mathbf{z}^{(j)}))\big)$
+      - $\text{Minimax loss} = V = \frac{1}{m}\sum_{i=1}^{m}\log D(\mathbf{x}^{(i)}) + \frac{1}{n}\sum_{j=1}^{n}\log\big(1-D(G(\mathbf{z}^{(j)}))\big)$
         - 오타 수정 근거
           - 첫 항은 D(x)가 1에 가까울수록 작아지고 0에 가까울수록 커진다. 이 식을 최대화하면 D(x)가 0으로 향하며 진짜 이미지를 1로 판정하려는 판별기의 목적과 모순된다. 첫째 항의 부호가 +여야 D(x)가 커질 때 값도 커져서 목적과 일치한다.
       - 따라서 전체적인 머신러닝의 목표 함수는 다음과 같다.
